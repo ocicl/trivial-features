@@ -9,7 +9,7 @@ https://github.com/trivial-features/trivial-features/pull/29 is merged.
 
 |---------+--------------------------------------------------------------|
 | source  | git:https://github.com/trivial-features/trivial-features.git |
-| commit  | a0cac25                                                      |
+| commit  | c05a9d3                                                      |
 | systems | trivial-features                                             |
 |---------+--------------------------------------------------------------|
   
